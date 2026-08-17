@@ -13,7 +13,7 @@ A secure and scalable **User Management System** built with **Laravel**, designe
 * Access Restriction by Role
 * Profile Management
 * Secure API Endpoints
-* Input Validation
+* Input Validations
 
 ## Roles
 
